@@ -5,8 +5,11 @@ SSO via OAuth2 using Keycloak Open Source Identity and Access Management
 
 ## Server Infrastructure
 
-* HTTP REST Node
-* UI Backend Server
+* SSO keycloak authentication server
+* HTTP REST server node
+* UI backend server
+* Zipkin distributed tracing system
+* logstash distributed logging
 
 ## Clients
 
