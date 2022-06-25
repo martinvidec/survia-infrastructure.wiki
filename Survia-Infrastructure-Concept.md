@@ -1,4 +1,4 @@
-##Authentication
+## Authentication
 
 SSO via OAuth2 using Keycloak Open Source Identity and Access Management
 [https://www.keycloak.org/](https://www.keycloak.org/)
