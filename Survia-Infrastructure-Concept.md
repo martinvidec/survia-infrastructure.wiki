@@ -10,6 +10,8 @@ SSO via OAuth2 using Keycloak Open Source Identity and Access Management
 * UI backend server
 * Zipkin distributed tracing system
 * logstash distributed logging
+* elasticsearch server required by logstash
+* PostgreSQL database Server
 
 ## Clients
 
