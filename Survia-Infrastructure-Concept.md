@@ -17,4 +17,7 @@ SSO via OAuth2 using Keycloak Open Source Identity and Access Management
 
 * Flutter App for Android and iOS
 
+## Certificates for Public Endpoints
+[https://letsencrypt.org/](https://letsencrypt.org/)
+
  
