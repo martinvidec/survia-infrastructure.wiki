@@ -16,7 +16,8 @@ C --> D
 erDiagram
 USERS }|--|{ GROUPS : has
 USERS }|--|{ ROLES : has
-USERS ||--|o ADDRESS : has
+USERS ||--o{ BOOKS : borrows
+BOOKS ||--|{ AUTHORS : "written by"
 ```
 
 ## Sequence Diagramm
