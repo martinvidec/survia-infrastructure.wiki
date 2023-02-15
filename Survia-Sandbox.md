@@ -14,8 +14,9 @@ C --> D
 ## ER Diagramm
 ```mermaid
 erDiagram
-USERS }o--|{ GROUPS : has
-USERS }o--|{ ROLES : has
+USERS }|--|{ GROUPS : has
+USERS }|--|{ ROLES : has
+USERS ||--|o ADDRESS : has
 ```
 
 ## Sequence Diagramm
