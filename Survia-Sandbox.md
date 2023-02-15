@@ -1,7 +1,8 @@
 Testpage for documentation techniques used within Survia wikis on Github
 
 # UML Diagramms
-UML diagramms are created using Mermaid see: [https://mermaid.js.org/syntax/examples.html](https://mermaid.js.org/syntax/examples.html) 
+UML diagramms are created using Mermaid see: [https://mermaid.js.org/syntax/examples.html](https://mermaid.js.org/syntax/examples.html). 
+Mermaid provides a visual editor at [https://mermaid.live/](https://mermaid.live/).
 
 ## Basic Flowchart
 ```mermaid
