@@ -12,7 +12,7 @@
 #### Authentication
 * Keycloak as identity broker
 
-#### Telemetry / Tracing / Logging
+#### Telemetry, Tracing and Logging
 * OpenTelemetry: [https://github.com/open-telemetry](https://github.com/open-telemetry)
 * Zipkin
 * Logstash
