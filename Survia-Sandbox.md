@@ -21,13 +21,6 @@ USERS ||--o{ BOOKS : borrows
 BOOKS ||--|{ AUTHORS : "written by"
 ```
 
-## Sequence Diagram
-```mermaid
-sequenceDiagram
-Client ->> Server : Request
-Server -->> Client : Response
-```
-
 ## Class Diagram
 ```mermaid
 classDiagram
@@ -51,4 +44,11 @@ classDiagram
       +bool is_wild
       +run()
     }
+```
+
+## Sequence Diagram
+```mermaid
+sequenceDiagram
+Client ->> Server : Request
+Server -->> Client : Response
 ```
