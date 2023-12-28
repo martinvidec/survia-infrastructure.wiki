@@ -3,18 +3,20 @@
 SSO via OAuth2 using Keycloak Open Source Identity and Access Management
 [https://www.keycloak.org/](https://www.keycloak.org/)
 
-## Server Infrastructure
+## Infrastructure
+
+#### Server side
 
 * SSO keycloak authentication server
 * HTTP REST server node
 * UI backend server
 * Zipkin distributed tracing system
-* logstash distributed logging
-* elasticsearch server required by logstash
-* PostgreSQL database Server
-* TODO: Service Discovery
+* Logstash distributed logging
+* Elasticsearch server required by logstash
+* PostgreSQL database server
+* TODO: service discovery? At this point service discovery features are not neccessary and would lead to an overengineered system. 
 
-## Clients
+#### Client side
 
 * Flutter App for Android and iOS
 
