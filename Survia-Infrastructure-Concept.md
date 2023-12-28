@@ -12,6 +12,7 @@ SSO via OAuth2 using Keycloak Open Source Identity and Access Management
 * logstash distributed logging
 * elasticsearch server required by logstash
 * PostgreSQL database Server
+* TODO: Service Discovery
 
 ## Clients
 
