@@ -21,12 +21,12 @@ SSO via OAuth2 using Keycloak Open Source Identity and Access Management
 
 ```mermaid
 flowchart TD
-A[Keycloak SSO identity broker]------B[survia-node]
-A-----D[survia-ui backend]
-C[config server node]------B
-C[config server node]-----D
+A[Keycloak SSO identity broker]----B[survia-node]
+A---D[survia-ui backend]
+C[config server node]----B
+C[config server node]---D
 B----D
-E[database]------B
+E[database]----B
 B---F[REST Client A]
 B---G[REST Client B]
 ```
